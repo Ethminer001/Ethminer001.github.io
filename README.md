@@ -14,7 +14,7 @@ Each case study states where its data came from. Synthetic and sample data are m
 
 **What 71 Shopify stores do with price.** Real data: public catalogues, 22,956 products. 60% of products end in a round number and 20% end in .99 or a 9. [Read the study](https://olowu-pricing-study.netlify.app/), [code](https://github.com/Ethminer001/dtc-pricing-study)
 
-**The Last 40 Million: financial exclusion in Nigeria.** Real data: EFInA 2023 survey, 26,930 adults. Education is the strongest predictor of exclusion. [Dashboard](https://the-last-40-million.vercel.app), [code](https://github.com/Ethminer001/the-last-40-million)
+**The Last 40 Million: financial exclusion in Nigeria.** Real data: EFInA 2023 survey, 26,930 adults, weighted. 25.6% are excluded, close to the 26% in EFInA's own report. Education has the strongest link with exclusion. [Dashboard](https://the-last-40-million.vercel.app), [code](https://github.com/Ethminer001/the-last-40-million)
 
 **Does the money match the orders? Reconciling 99,441 e-commerce orders.** Real data: Olist's public Brazilian orders, billing lines and payments. 1,370 orders (1.38%) have a real mismatch; 1,231 cancelled orders still show a payment but the data has no refund column. [Write-up and code](https://github.com/Ethminer001/olist-payment-reconciliation)
 
